@@ -1,0 +1,10 @@
+{
+  "name": "btc15-predictor",
+  "version": "2.1.0",
+  "description": "BTC 15-minute predictor with live market data relay (Coinbase, Kraken, Kalshi)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "mock": "MOCK=1 node server.js" },
+  "engines": { "node": ">=22" },
+  "license": "UNLICENSED",
+  "private": true
+}
